@@ -1,0 +1,29 @@
+Sea la siguiente signatura:
+∑= {antMedia, antConsiderable, exp, conduceTiempoMedio, conduceTiempoConsiderable, cansado, viajaAcompañado, causanteAccidente, joven, bebido}, donde
+
+	antMedia = "Se trata de un conductor con antigüedad entre 2-3 años"
+	antConsiderable = "Se trata de un conductor con antigüedad mayor a 3 años"
+	exp = "El conductor es experimentado"
+	conduceTiempoMedio = "Se trata de un conductor que lleva conduciendo entre 2-3 horas"
+	conduceTiempoConsiderable = "Se trata de un conductor que lleva conduciendo durante más de tres horas"
+	cansado = "El conductor está cansado"
+	viajaAcompañado = "El conductor no viaja solo"
+	causanteAccidente = "El conductor es el causante del accidente"
+	joven = "El conductor es joven"
+	bebido = "El conductor ha bebido alcohol"
+
+Por tanto, 
+   REGLAS:
+      R1: Si antMedia Entonces exp, FC=0.5
+      R2: Si antConsiderable Entonces exp, FC=0.9
+      R3: Si conduceTiempoMedio Entonces cansado, FC=0.5
+      R4: Si conduceTiempoConsiderable Entonces cansado, FC=1
+      R5: Si exp y viajaAcompañado Entonces causanteAccidente, FC=-0.5
+      R6: Si cansado Entonces causanteAccidente, FC=0.5
+      R7: Si joven o bebido Entonces causanteAccidente, FC=0.7
+
+   HECHOS:
+      FC(antMedia)=-1; FC(antConsiderable)=1; FC(conduceTiempoMedio)=1; FC(conduceTiempoConsiderable)=-1;
+      FC(viajaAcompañado)=0; FC(joven)=0.4; FC(bebido)=-1
+
+

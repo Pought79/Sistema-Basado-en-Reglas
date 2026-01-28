@@ -1,0 +1,143 @@
+BC utilizada: .\PruebaA\BC.txt
+BH utilizada: .\PruebaA\BH.txt
+Objetivo: serPolicia
+CC= {R8}
+R8 (regla activada)
+R= {R8}
+Eliminar R8 --> CC= {}
+Nuevas Metas= {hacerEntrevista}
+Meta= hacerEntrevista
+Nuevas Metas= {}
+Verificar ( hacerEntrevista, {titESO, titAccesoUni, titA2Ingles, noTrabaja, noTareas, correParDeHoras, preparaPsicotecnico, pasaReconocimientoMedico})
+{
+	CC= {R7}
+	R7 (regla activada)
+	R= {R7}
+	Eliminar R7 --> CC= {}
+	Nuevas Metas= {superaPruebas}
+	Meta= superaPruebas
+	Nuevas Metas= {}
+	Verificar ( superaPruebas, {titESO, titAccesoUni, titA2Ingles, noTrabaja, noTareas, correParDeHoras, preparaPsicotecnico, pasaReconocimientoMedico})
+	{
+		CC= {R3, R4, R6}
+		R6 (regla activada)
+		R= {R6}
+		Eliminar R6 --> CC= {R3, R4}
+		Nuevas Metas= {superaPruebaFisica, pasaReconocimientoMedico}
+		Meta= superaPruebaFisica
+		Nuevas Metas= {pasaReconocimientoMedico}
+		Verificar ( superaPruebaFisica, {titESO, titAccesoUni, titA2Ingles, noTrabaja, noTareas, correParDeHoras, preparaPsicotecnico, pasaReconocimientoMedico})
+		{
+			CC= {R5}
+			R5 (regla activada)
+			R= {R5}
+			Eliminar R5 --> CC= {}
+			Nuevas Metas= {correParDeHoras}
+			Meta= correParDeHoras
+			Nuevas Metas= {}
+			Verificar ( correParDeHoras, {titESO, titAccesoUni, titA2Ingles, noTrabaja, noTareas, correParDeHoras, preparaPsicotecnico, pasaReconocimientoMedico})
+			{
+				El hecho "correParDeHoras" ya se encuentra en la base de hechos.
+			}
+			Caso 3 para regla R5: correParDeHoras, FC=0.99
+			Objetivo: superaPruebaFisica
+			FC obtenido para dicho objetivo: 0.594
+		}
+		Caso 2 para regla R6: R3, FC=0.5; R4, FC=0.8
+		Caso 1 para regla R6: superaPruebaFisica, FC=0.594; pasaReconocimientoMedico, FC=0.95
+		Meta= pasaReconocimientoMedico
+		Nuevas Metas= {}
+		Verificar ( pasaReconocimientoMedico, {titESO, titAccesoUni, titA2Ingles, noTrabaja, noTareas, correParDeHoras, preparaPsicotecnico, pasaReconocimientoMedico, superaPruebaFisica})
+		{
+			El hecho "pasaReconocimientoMedico" ya se encuentra en la base de hechos.
+		}
+		Caso 2 para regla R6: R3, FC=0.5; R4, FC=0.8
+		Caso 1 para regla R6: superaPruebaFisica, FC=0.594; pasaReconocimientoMedico, FC=0.95
+		R3 (regla activada)
+		R= {R3}
+		Eliminar R3 --> CC= {R4}
+		Nuevas Metas= {preparaPsicotecnico}
+		Meta= preparaPsicotecnico
+		Nuevas Metas= {}
+		Verificar ( preparaPsicotecnico, {titESO, titAccesoUni, titA2Ingles, noTrabaja, noTareas, correParDeHoras, preparaPsicotecnico, pasaReconocimientoMedico, superaPruebaFisica})
+		{
+			El hecho "preparaPsicotecnico" ya se encuentra en la base de hechos.
+		}
+		Caso 2 para regla R3: R4, FC=0.8
+		Caso 3 para regla R3: preparaPsicotecnico, FC=0.99
+		R4 (regla activada)
+		R= {R4}
+		Eliminar R4 --> CC= {}
+		Nuevas Metas= {estudiarOposicion}
+		Meta= estudiarOposicion
+		Nuevas Metas= {}
+		Verificar ( estudiarOposicion, {titESO, titAccesoUni, titA2Ingles, noTrabaja, noTareas, correParDeHoras, preparaPsicotecnico, pasaReconocimientoMedico, superaPruebaFisica})
+		{
+			CC= {R2}
+			R2 (regla activada)
+			R= {R2}
+			Eliminar R2 --> CC= {}
+			Nuevas Metas= {noTrabaja, noTareas, titulosNecesarios}
+			Meta= noTrabaja
+			Nuevas Metas= {noTareas, titulosNecesarios}
+			Verificar ( noTrabaja, {titESO, titAccesoUni, titA2Ingles, noTrabaja, noTareas, correParDeHoras, preparaPsicotecnico, pasaReconocimientoMedico, superaPruebaFisica})
+			{
+				El hecho "noTrabaja" ya se encuentra en la base de hechos.
+			}
+			Caso 1 para regla R2: noTrabaja, FC=0.4; noTareas, FC=0.6; titulosNecesarios, FC=0
+			Meta= noTareas
+			Nuevas Metas= {titulosNecesarios}
+			Verificar ( noTareas, {titESO, titAccesoUni, titA2Ingles, noTrabaja, noTareas, correParDeHoras, preparaPsicotecnico, pasaReconocimientoMedico, superaPruebaFisica})
+			{
+				El hecho "noTareas" ya se encuentra en la base de hechos.
+			}
+			Caso 1 para regla R2: noTrabaja, FC=0.4; noTareas, FC=0.6; titulosNecesarios, FC=0
+			Meta= titulosNecesarios
+			Nuevas Metas= {}
+			Verificar ( titulosNecesarios, {titESO, titAccesoUni, titA2Ingles, noTrabaja, noTareas, correParDeHoras, preparaPsicotecnico, pasaReconocimientoMedico, superaPruebaFisica})
+			{
+				CC= {R1}
+				R1 (regla activada)
+				R= {R1}
+				Eliminar R1 --> CC= {}
+				Nuevas Metas= {titESO, titAccesoUni, titA2Ingles}
+				Meta= titESO
+				Nuevas Metas= {titAccesoUni, titA2Ingles}
+				Verificar ( titESO, {titESO, titAccesoUni, titA2Ingles, noTrabaja, noTareas, correParDeHoras, preparaPsicotecnico, pasaReconocimientoMedico, superaPruebaFisica})
+				{
+					El hecho "titESO" ya se encuentra en la base de hechos.
+				}
+				Caso 1 para regla R1: titESO, FC=1; titAccesoUni, FC=1; titA2Ingles, FC=0.7
+				Meta= titAccesoUni
+				Nuevas Metas= {titA2Ingles}
+				Verificar ( titAccesoUni, {titESO, titAccesoUni, titA2Ingles, noTrabaja, noTareas, correParDeHoras, preparaPsicotecnico, pasaReconocimientoMedico, superaPruebaFisica})
+				{
+					El hecho "titAccesoUni" ya se encuentra en la base de hechos.
+				}
+				Caso 1 para regla R1: titESO, FC=1; titAccesoUni, FC=1; titA2Ingles, FC=0.7
+				Meta= titA2Ingles
+				Nuevas Metas= {}
+				Verificar ( titA2Ingles, {titESO, titAccesoUni, titA2Ingles, noTrabaja, noTareas, correParDeHoras, preparaPsicotecnico, pasaReconocimientoMedico, superaPruebaFisica})
+				{
+					El hecho "titA2Ingles" ya se encuentra en la base de hechos.
+				}
+				Caso 1 para regla R1: titESO, FC=1; titAccesoUni, FC=1; titA2Ingles, FC=0.7
+				Objetivo: titulosNecesarios
+				FC obtenido para dicho objetivo: 0.7
+			}
+			Caso 1 para regla R2: noTrabaja, FC=0.4; noTareas, FC=0.6; titulosNecesarios, FC=0.7
+			Objetivo: estudiarOposicion
+			FC obtenido para dicho objetivo: 0.54
+		}
+		Caso 3 para regla R4: estudiarOposicion, FC=0.54
+		Objetivo: superaPruebas
+		FC obtenido para dicho objetivo: 0.81539
+	}
+	Caso 3 para regla R7: superaPruebas, FC=0.81539
+	Objetivo: hacerEntrevista
+	FC obtenido para dicho objetivo: 0.81539
+}
+Caso 3 para regla R8: hacerEntrevista, FC=0.81539
+Objetivo: serPolicia
+FC obtenido para dicho objetivo: 0.570773
+Resultado: 0.570773

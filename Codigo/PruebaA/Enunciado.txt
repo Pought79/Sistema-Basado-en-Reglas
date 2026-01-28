@@ -1,0 +1,63 @@
+María, una mujer que tiene formada una familia, nos cuenta su historia, en la cual ella dejó de estudiar a una temprana edad para empezar a trabajar, terminando octavo curso de la primaria, teniendo como único título de estudios académicos el de la primaria. Ella siempre tuvo el sueño de ser policía nacional, pero nunca fue incentivada a estudiar más, simplemente vió que estudiar le daba pereza y nadie le puso pegas en que empezase a trabajar. Eso hasta hace unos años, en los que María, frustrada por no haber logrado nunca su sueño de ser policía, se propuso sacarse el título, teniendo que empezar por sacarse la ESO y, posteriormente, sacarse el título de acceso a la universidad, ya que sin esos títulos no puede opositar. 
+
+Si quiere ser policía tiene que superar muchos requisitos: Además de los títulos académicos mencionados con anterioridad, también necesita de un A2 en inglés como mínimo, superar unas pruebas físicas, junto con un reconocimiento médico. También, tiene que superar la prueba de los psicotécnicos y, obviamente, aprobar la oposición.
+
+El problema es que María, al ya llevar una vida en la que había dado por hecho que no iba a lograr ser policía, mantuvo un estilo de vida en el que solamente cuidaba del hogar y trabajaba limpiando casas. Esto ha de cambiar, puesto que no es compatible prepararse todos estos requisitos con hacer las tareas del hogar y encima trabajar. Esto solamente será un problema a la hora de estudiar, puesto que tiene reservadas tres horas fijas al día para correr y prepararse el psicotécnico (dos horas para correr y una para el psicotécnico).
+
+Después de haber pasado por toda esta serie de pruebas, deberá hacer una entrevista, bastante dura porque ser policía es un trabajo que no está hecho para cualquiera, entonces hay que filtrar bien a la gente, y una vez realizada, en caso de superarla, podrá empezar a formarse en la Escuela Nacional de Policía en Ávila. 
+
+Cabe destacar que la preparación de las distintas pruebas no garantiza al 100% que vayan a ser superadas puesto que entran factores externos como si ha ocurrido una urgencia, los nervios que se tienen a la hora de realizar las diferentes pruebas, etcétera.
+
+María tiene claro que si quiere conseguir su sueño de ser policía nacional, tendrá que tener en cuenta lo siguiente:
+
+Si María tiene los títulos de la ESO, de acceso a la universidad y el A2 de inglés es completamente seguro que María va a tener los títulos necesarios para presentarse al examen.
+
+María podrá estudiar para la oposición con una evidencia de 0.9 siempre y cuando tenga los títulos académicos necesarios y no tenga que trabajar o estudiar.
+
+Si María se saca la oposición, al ser esta la prueba más difícil de todas, tendrá casi total seguridad de pasar todas las pruebas (0.8), ya que si ha podido con lo difícil, las otras pruebas le serán más leves; pero eso sí, tiene que estudiar para ello. 
+El psicotécnico es una prueba que aunque tenga un cierto grado de dificultad, al sacárselo no tendrá tanta certeza de sacarse las otras pruebas, puesto que requieren más esfuerzo, por lo que su certeza será de 0.5.
+Y la prueba física, es más difícil que el psicotécnico ya que requiere más disciplina, pero más fácil que la oposición al ser ejercicio físico y no una serie de conociemientos que en cualquier momento puede variar, por lo que le asignaremos una certeza de que si ha superado la prueba física, superará las demás, del 0.6.
+
+Conseguirá, con total seguridad, ser apta físicamente hablando en el momento en el que pase el reconocimiento médico y pase la prueba física.
+
+Finalmente, en caso de que haya podido con todas estas pruebas, seguramente pasará a la entrevista final.
+
+Si pasa la entrevista final, la cual tiene una evidencia de 0.7 para ser pasada, entonces María empezará a formarse como policía en la academia. 
+
+La información que nos ha contado María es que en 2022 se sacó el título de la ESO y en 2023 el acceso a la universidad, solamente le falta el título de inglés, que se sacará en los próximos meses haciendo un intensivo, tiene buenas capacidades, por lo que se sacará el A2 de inglés con una evidencia de 0.7. Ahora mismo, para tener más tiempo, ha decidido empezar a dejar de trabajar tanto, sin dejarlo del todo para sustentar a su familia económicamente (entenderemos que el factor de certeza de que ella no esté trabajando es de 0.4).
+
+Los miembros de su familia, preocupados porque ella no pueda lograr su sueño, deciden colaborar con las tareas del hogar para así quitarle la carga de trabajo (entenderemos que el factor de certeza de que no tenga tareas del hogar es de 0.6). 
+
+Tanto el tiempo reservado para correr como el tiempo reservado para practicar para el psicotécnico, María lo va a llevar a cabo casi siempre, a no ser que haya algún imprevisto, por lo que tenemos una evidencia de 0.99 para ambos.
+
+María solamente tiene hipermetropía como única pega física, entonces creemos que será capaz de superar el examen médico con una certeza de 0.95.
+
+¿Conseguirá María lograr su sueño de ser policía?
+
+
+Formalizamos: 
+Sea la siguiente signatura: 
+∑= {titESO, titAccesoUni, titA2Ingles, titulosNecesarios, noTrabaja, noTareas, estudiarOposicion, preparaPsicotecnico, correParDeHoras, superaPruebaFisica, pasaReconocimientoMedico, superaPruebas, hacerEntrevista, serPolicia}, donde
+    titESO = "María tiene el título de la ESO"; titAccesoUni = "María tiene el título de acceso a la universidad"; titA2Ingles = "María tiene el A2 de inglés como mínimo"; titulosNecesarios = "María tiene los títulos necesarios para presentarse al examen";
+    noTrabaja = "María no trabaja"; noTareas = "No tiene que hacer tareas del hogar"; 
+    estudiarOposicion = "María puede estudiar para la oposición"; preparaPsicotecnico = "María se prepara el psicotécnico"; 
+    correParDeHoras = "María corre durante un par de horas diarias"; superaPruebaFisica = "María pasa la prueba física"; pasaReconocimientoMedico = "María pasa el reconocimiento médico"
+    superaPruebas = "María supera el psicotécnico, es físicamente apta y apruebas las oposiciones"; hacerEntrevista = "María hace la entrevista personal"; serPolicia = "María empieza a formarse como policía en la academia"
+
+Por tanto,
+
+REGLAS:
+    R1: Si titESO, titAccesoUni y titA2Ingles, entonces titulosNecesarios. (FC= 1)
+    R2: Si noTrabaja o noTareas y titulosNecesarios, entonces estudiarOposicion. (FC= 0.9)
+    R3: Si preparaPsicotecnico, entonces superaPruebas. (FC= 0.5)
+    R4: Si estudiarOposicion, entonces superaPruebas. (FC= 0.8)
+    R5: Si correParDeHoras, entonces superaPruebaFisica. (FC= 0.6)
+    R6: Si superaPruebaFisica y pasaReconocimientoMedico, entonces superaPruebas. (FC= 0.6)
+    R7: Si superaPruebas, entonces hacerEntrevista. (FC= 1)
+    R8: Si hacerEntrevista, entonces serPolicia. (FC= 0.7)
+
+
+HECHOS:
+    FC(titESO)= 1; FC(titAccesoUni)= 1; FC(titA2Ingles)= 0.7; FC(noTrabaja)= -0.6; FC(noTareas)= -0.4; FC(correParDeHoras)= 0.99; FC(preparaPsicotecnico)= 0.99;
+    FC(pasaReconocimientoMedico)= 0.95
+    

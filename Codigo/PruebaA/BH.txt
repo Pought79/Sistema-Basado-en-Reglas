@@ -1,0 +1,11 @@
+8
+titESO, FC=1
+titAccesoUni, FC=1
+titA2Ingles, FC=0.7
+noTrabaja, FC=0.4
+noTareas, FC=0.6
+correParDeHoras, FC=0.99
+preparaPsicotecnico, FC=0.99
+pasaReconocimientoMedico, FC=0.95
+Objetivo
+serPolicia

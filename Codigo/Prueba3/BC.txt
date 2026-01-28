@@ -1,0 +1,8 @@
+7
+R1: Si antMedia Entonces exp, FC=0.5
+R2: Si antConsiderable Entonces exp, FC=0.9
+R3: Si conduceTiempoMedio Entonces cansado, FC=0.5
+R4: Si conduceTiempoConsiderable Entonces cansado, FC=1
+R5: Si exp y viajaAcompañado Entonces causanteAccidente, FC=-0.5
+R6: Si cansado Entonces causanteAccidente, FC=0.5
+R7: Si joven o bebido Entonces causanteAccidente, FC=0.7

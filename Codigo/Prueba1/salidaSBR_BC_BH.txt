@@ -1,0 +1,71 @@
+BC utilizada: .\Prueba1\BC.txt
+BH utilizada: .\Prueba1\BH.txt
+Objetivo: h1
+CC= {R1, R2}
+R1 (regla activada)
+R= {R1}
+Eliminar R1 --> CC= {R2}
+Nuevas Metas= {h2, h3}
+Meta= h2
+Nuevas Metas= {h3}
+Verificar ( h2, {h2, h4, h5, h6, h7})
+{
+	El hecho "h2" ya se encuentra en la base de hechos.
+}
+Caso 2 para regla R1: R2, FC=1
+Caso 1 para regla R1: h2, FC=0.3; h3, FC=0
+Meta= h3
+Nuevas Metas= {}
+Verificar ( h3, {h2, h4, h5, h6, h7})
+{
+	CC= {R3, R4}
+	R3 (regla activada)
+	R= {R3}
+	Eliminar R3 --> CC= {R4}
+	Nuevas Metas= {h5, h6}
+	Meta= h5
+	Nuevas Metas= {h6}
+	Verificar ( h5, {h2, h4, h5, h6, h7})
+	{
+		El hecho "h5" ya se encuentra en la base de hechos.
+	}
+	Caso 2 para regla R3: R4, FC=-0.5
+	Caso 1 para regla R3: h5, FC=0.6; h6, FC=0.9
+	Meta= h6
+	Nuevas Metas= {}
+	Verificar ( h6, {h2, h4, h5, h6, h7})
+	{
+		El hecho "h6" ya se encuentra en la base de hechos.
+	}
+	Caso 2 para regla R3: R4, FC=-0.5
+	Caso 1 para regla R3: h5, FC=0.6; h6, FC=0.9
+	R4 (regla activada)
+	R= {R4}
+	Eliminar R4 --> CC= {}
+	Nuevas Metas= {h7}
+	Meta= h7
+	Nuevas Metas= {}
+	Verificar ( h7, {h2, h4, h5, h6, h7})
+	{
+		El hecho "h7" ya se encuentra en la base de hechos.
+	}
+	Caso 3 para regla R4: h7, FC=0.5
+	Objetivo: h3
+	FC obtenido para dicho objetivo: 0.226667
+}
+Caso 2 para regla R1: R2, FC=1
+Caso 1 para regla R1: h2, FC=0.3; h3, FC=0.226667
+R2 (regla activada)
+R= {R2}
+Eliminar R2 --> CC= {}
+Nuevas Metas= {h4}
+Meta= h4
+Nuevas Metas= {}
+Verificar ( h4, {h2, h4, h5, h6, h7, h3})
+{
+	El hecho "h4" ya se encuentra en la base de hechos.
+}
+Caso 3 para regla R2: h4, FC=0.6
+Objetivo: h1
+FC obtenido para dicho objetivo: 0.66
+Resultado: 0.66

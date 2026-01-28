@@ -1,0 +1,9 @@
+8
+R1: Si titESO y titAccesoUni y titA2Ingles Entonces titulosNecesarios, FC=1
+R2: Si noTrabaja o noTareas y titulosNecesarios Entonces estudiarOposicion, FC=0.9
+R3: Si preparaPsicotecnico Entonces superaPruebas, FC=0.5
+R4: Si estudiarOposicion Entonces superaPruebas, FC=0.8
+R5: Si correParDeHoras Entonces superaPruebaFisica, FC=0.6
+R6: Si superaPruebaFisica y pasaReconocimientoMedico Entonces superaPruebas, FC=0.6
+R7: Si superaPruebas Entonces hacerEntrevista, FC=1
+R8: Si hacerEntrevista Entonces serPolicia, FC=0.7

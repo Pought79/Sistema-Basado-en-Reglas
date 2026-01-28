@@ -1,0 +1,10 @@
+7
+antMedia, FC=-1
+antConsiderable, FC=1
+conduceTiempoMedio, FC=1
+conduceTiempoConsiderable, FC=-1
+viajaAcompañado, FC=-1
+joven, FC=0.4
+bebido, FC=0
+Objetivo
+causanteAccidente

@@ -1,0 +1,108 @@
+BC utilizada: .\Prueba3\BC.txt
+BH utilizada: .\Prueba3\BH.txt
+Objetivo: causanteAccidente
+CC= {R5, R6, R7}
+R5 (regla activada)
+R= {R5}
+Eliminar R5 --> CC= {R6, R7}
+Nuevas Metas= {exp, viajaAcompañado}
+Meta= exp
+Nuevas Metas= {viajaAcompañado}
+Verificar ( exp, {antMedia, antConsiderable, conduceTiempoMedio, conduceTiempoConsiderable, viajaAcompañado, joven, bebido})
+{
+	CC= {R1, R2}
+	R1 (regla activada)
+	R= {R1}
+	Eliminar R1 --> CC= {R2}
+	Nuevas Metas= {antMedia}
+	Meta= antMedia
+	Nuevas Metas= {}
+	Verificar ( antMedia, {antMedia, antConsiderable, conduceTiempoMedio, conduceTiempoConsiderable, viajaAcompañado, joven, bebido})
+	{
+		El hecho "antMedia" ya se encuentra en la base de hechos.
+	}
+	Caso 2 para regla R1: R2, FC=0.9
+	Caso 3 para regla R1: antMedia, FC=-1
+	R2 (regla activada)
+	R= {R2}
+	Eliminar R2 --> CC= {}
+	Nuevas Metas= {antConsiderable}
+	Meta= antConsiderable
+	Nuevas Metas= {}
+	Verificar ( antConsiderable, {antMedia, antConsiderable, conduceTiempoMedio, conduceTiempoConsiderable, viajaAcompañado, joven, bebido})
+	{
+		El hecho "antConsiderable" ya se encuentra en la base de hechos.
+	}
+	Caso 3 para regla R2: antConsiderable, FC=1
+	Objetivo: exp
+	FC obtenido para dicho objetivo: 0.9
+}
+Caso 2 para regla R5: R6, FC=0.5; R7, FC=0.7
+Caso 1 para regla R5: exp, FC=0.9; viajaAcompañado, FC=-1
+Meta= viajaAcompañado
+Nuevas Metas= {}
+Verificar ( viajaAcompañado, {antMedia, antConsiderable, conduceTiempoMedio, conduceTiempoConsiderable, viajaAcompañado, joven, bebido, exp})
+{
+	El hecho "viajaAcompañado" ya se encuentra en la base de hechos.
+}
+Caso 2 para regla R5: R6, FC=0.5; R7, FC=0.7
+Caso 1 para regla R5: exp, FC=0.9; viajaAcompañado, FC=-1
+R7 (regla activada)
+R= {R7}
+Eliminar R7 --> CC= {R6}
+Nuevas Metas= {joven, bebido}
+Meta= joven
+Nuevas Metas= {bebido}
+Verificar ( joven, {antMedia, antConsiderable, conduceTiempoMedio, conduceTiempoConsiderable, viajaAcompañado, joven, bebido, exp})
+{
+	El hecho "joven" ya se encuentra en la base de hechos.
+}
+Caso 2 para regla R7: R6, FC=0.5
+Caso 1 para regla R7: joven, FC=0.4; bebido, FC=0
+Meta= bebido
+Nuevas Metas= {}
+Verificar ( bebido, {antMedia, antConsiderable, conduceTiempoMedio, conduceTiempoConsiderable, viajaAcompañado, joven, bebido, exp})
+{
+	El hecho "bebido" ya se encuentra en la base de hechos.
+}
+Caso 2 para regla R7: R6, FC=0.5
+Caso 1 para regla R7: joven, FC=0.4; bebido, FC=0
+R6 (regla activada)
+R= {R6}
+Eliminar R6 --> CC= {}
+Nuevas Metas= {cansado}
+Meta= cansado
+Nuevas Metas= {}
+Verificar ( cansado, {antMedia, antConsiderable, conduceTiempoMedio, conduceTiempoConsiderable, viajaAcompañado, joven, bebido, exp})
+{
+	CC= {R3, R4}
+	R3 (regla activada)
+	R= {R3}
+	Eliminar R3 --> CC= {R4}
+	Nuevas Metas= {conduceTiempoMedio}
+	Meta= conduceTiempoMedio
+	Nuevas Metas= {}
+	Verificar ( conduceTiempoMedio, {antMedia, antConsiderable, conduceTiempoMedio, conduceTiempoConsiderable, viajaAcompañado, joven, bebido, exp})
+	{
+		El hecho "conduceTiempoMedio" ya se encuentra en la base de hechos.
+	}
+	Caso 2 para regla R3: R4, FC=1
+	Caso 3 para regla R3: conduceTiempoMedio, FC=1
+	R4 (regla activada)
+	R= {R4}
+	Eliminar R4 --> CC= {}
+	Nuevas Metas= {conduceTiempoConsiderable}
+	Meta= conduceTiempoConsiderable
+	Nuevas Metas= {}
+	Verificar ( conduceTiempoConsiderable, {antMedia, antConsiderable, conduceTiempoMedio, conduceTiempoConsiderable, viajaAcompañado, joven, bebido, exp})
+	{
+		El hecho "conduceTiempoConsiderable" ya se encuentra en la base de hechos.
+	}
+	Caso 3 para regla R4: conduceTiempoConsiderable, FC=-1
+	Objetivo: cansado
+	FC obtenido para dicho objetivo: 0.5
+}
+Caso 3 para regla R6: cansado, FC=0.5
+Objetivo: causanteAccidente
+FC obtenido para dicho objetivo: 0.46
+Resultado: 0.46
